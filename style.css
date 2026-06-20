@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.CAS{
+    width: 60%;
+    height: 60%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.CA{
+    width: 225px;
+    height: 275px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 1000px;
+}
+.CAF img,
+.CAB img{
+    width: 70%;
+    box-shadow: 0px 20px  20px #353535;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.CAI{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+    display:  flex;
+    justify-content: center;
+    align-items: center;
+}
+.CA:hover .CAI{
+    transform: rotateY(180deg);
+}
+.CAF, .CAB{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 16px;
+    backface-visibility: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.CAB{
+    transform: rotateY(180deg);
+}
